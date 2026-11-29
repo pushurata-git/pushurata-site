@@ -6,14 +6,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Bandolier &mdash; Pushurata</title>
   <meta name="description"
-    content="Bandolier — a fast-paced 2D top-down pixel-art shooter built around disposable scavenged firearms, equipment progression, and corpse runs.">
+    content="Scavenge loaded guns, blast through monster-packed catacombs, and toss them when they click empty. A fast top-down pixel shooter with Diablo 2-style gear hunting.">
   <link rel="canonical" href="https://pushurata.com/bandolier/">
 
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://pushurata.com/bandolier/">
   <meta property="og:title" content="Bandolier — Pushurata">
   <meta property="og:description"
-    content="A fast-paced 2D top-down pixel-art shooter built around disposable scavenged firearms, Diablo 2-inspired loot progression, and corpse runs.">
+    content="Scavenge loaded guns, blast through monster-packed catacombs, and toss them when they click empty. A fast top-down pixel shooter with Diablo 2-style gear hunting.">
   <meta property="og:image" content="https://pushurata.com/bandolier/assets/cover.png">
   <meta property="og:image:width" content="1152">
   <meta property="og:image:height" content="648">
@@ -35,8 +35,9 @@
       <p class="eyebrow">Game &middot; In Development</p>
       <h1 class="wordmark">Bandolier</h1>
       <p class="intro">
-        A fast-paced 2D top-down pixel-art shooter built around disposable scavenged firearms, <em>Diablo
-          2</em>-inspired loot progression, and corpse runs. Written in C++20 and SDL3 for desktop and mobile.
+        Scavenge loaded guns, blast through monster-packed catacombs, and toss them when they click empty. A fast
+        top-down pixel shooter with <em>Diablo 2</em>-style gear hunting &mdash; where the guns stay pure and your rig
+        makes the build.
       </p>
     </header>
 
@@ -46,51 +47,48 @@
           alt="Bandolier pixel-art emblem showing a crossed sawed-off shotgun and leather bandolier loaded with shells against dark dungeon brick"
           width="1152" height="648">
       </div>
-      <figcaption class="media-caption">Working title and early emblem &mdash; final visual direction will follow once
-        world and endgame systems are in place.</figcaption>
     </figure>
 
-    <section class="section" aria-labelledby="about-heading">
-      <h2 class="section-label" id="about-heading">How it plays</h2>
+    <section class="section" aria-labelledby="pitch-heading">
+      <h2 class="section-label" id="pitch-heading">The pitch</h2>
       <p>
-        Push through compact exterior courtyards and dungeon rooms toward a sealed Boss Sanctum, weaving around monster
-        hordes with 360-degree movement and a short sidestep dash. You always carry an infinite-reserve Backup Sidearm
-        beside a tight holster of pre-loaded scavenged firearms that auto-reload on empty and discard at zero ammo.
+        Fight through crumbling courtyards and tight catacombs with a belt full of borrowed firepower. Every firearm you
+        pick up off the floor comes loaded and ready &mdash; empty it into a crowd, drop it, and grab whatever is next.
+        Your sidearm never runs dry, and you never touch a reload button.
       </p>
       <p>
-        Firearms stay pure handcrafted archetypes with no weapon rarities. Instead, six persistent equipment slots
-        managed back at the Encampment Stash drive buildcraft across difficulty tiers &mdash; and if you fall, your
-        equipped gear and unbanked drops wait on your corpse until you fight back to reclaim them or recall your gear to
-        camp.
+        Between runs, haul your loot back to camp and tune your rig. Instead of replacing a favorite shotgun because a
+        duller gun rolled higher numbers, every weapon keeps its handcrafted kick &mdash; while the gear you wear
+        reshapes how you fight across Nightmare and Hell.
       </p>
     </section>
 
     <section class="section" aria-labelledby="highlights-heading">
-      <h2 class="section-label" id="highlights-heading">Core loop</h2>
+      <h2 class="section-label" id="highlights-heading">Why it clicks</h2>
       <ul class="highlights">
         <li>
-          <h3>Disposable guns &amp; auto-reload</h3>
-          <p>Field weapons drop pre-loaded and discard at 0/0; empty magazines reload automatically and cancel on weapon
-            swap, with no reload button.</p>
+          <h3>Shoot, toss, keep moving</h3>
+          <p>Scavenged guns drop pre-loaded and vanish once spent. Empty magazines refill on their own while you weave
+            and dash &mdash; no reload key, no downtime, constant improvisation.</p>
         </li>
         <li>
-          <h3>Six-slot equipment &amp; Stash</h3>
-          <p>Armor, Boots, Bandolier rigs (+1 to +2 holster slots), Gloves, Potion Belts, and rule-bending Unique Relics
-            drive buildcraft across Normal, Nightmare, and Hell.</p>
+          <h3>Pure guns, deep loot</h3>
+          <p>No weapon rarity bloat. Six persistent gear slots &mdash; armor, boots, gloves, potion belts, bigger
+            bandoliers that hold extra guns, and rule-bending relics &mdash; drive the build.</p>
         </li>
         <li>
-          <h3>Desktop &amp; mobile ergonomics</h3>
-          <p>Lightweight native builds targeting 60 FPS even on modest Android hardware, pairing keyboard and mouse with
-            a radial touch layout.</p>
+          <h3>Built for desk and pocket</h3>
+          <p>Crisp 60 FPS arcade action on desktop and mobile alike, pairing mouse and keyboard with a radial touch
+            layout built for a real shooter.</p>
         </li>
       </ul>
     </section>
 
-    <section class="section" aria-labelledby="build-heading">
-      <h2 class="section-label" id="build-heading">In the current build</h2>
+    <section class="section" aria-labelledby="showcase-heading">
+      <h2 class="section-label" id="showcase-heading">Inside the Catacombs</h2>
       <p>
-        The playable MVP baseline is running on desktop and Android &mdash; one connected Catacombs map, five
-        handcrafted firearms, five monster roles, and the Plague Warden boss.
+        Already playable on desktop and Android: a connected Catacombs run with five punchy firearms, five distinct
+        monsters, and the Plague Warden waiting at the end.
       </p>
 
       <h3 class="subsection-label">Starter arsenal</h3>
@@ -101,7 +99,7 @@
               height="32">
           </div>
           <span class="sprite-name">Sidearm</span>
-          <span class="sprite-role">Infinite reserve</span>
+          <span class="sprite-role">Never runs dry</span>
         </li>
         <li class="sprite-card">
           <div class="sprite-well">
@@ -109,14 +107,14 @@
               height="32">
           </div>
           <span class="sprite-name">Shotgun</span>
-          <span class="sprite-role">6-pellet spread</span>
+          <span class="sprite-role">Room-clearing buckshot</span>
         </li>
         <li class="sprite-card">
           <div class="sprite-well">
             <img class="pixel-art" src="./assets/weapons/smg.png" alt="SMG pixel-art sprite" width="32" height="32">
           </div>
           <span class="sprite-name">SMG</span>
-          <span class="sprite-role">Rapid auto</span>
+          <span class="sprite-role">Bullet hose</span>
         </li>
         <li class="sprite-card">
           <div class="sprite-well">
@@ -124,7 +122,7 @@
               height="32">
           </div>
           <span class="sprite-name">Rail Rifle</span>
-          <span class="sprite-role">Piercing bolt</span>
+          <span class="sprite-role">Punches through lines</span>
         </li>
         <li class="sprite-card">
           <div class="sprite-well">
@@ -132,7 +130,7 @@
               width="32" height="32">
           </div>
           <span class="sprite-name">Launcher</span>
-          <span class="sprite-role">Area blast</span>
+          <span class="sprite-role">Crowd eraser</span>
         </li>
       </ul>
 
@@ -144,7 +142,7 @@
               height="32">
           </div>
           <span class="sprite-name">Swarmer</span>
-          <span class="sprite-role">Horde fodder</span>
+          <span class="sprite-role">Comes in packs</span>
         </li>
         <li class="sprite-card">
           <div class="sprite-well sprite-well-tall">
@@ -152,7 +150,7 @@
               height="32">
           </div>
           <span class="sprite-name">Ghoul</span>
-          <span class="sprite-role">Relentless melee</span>
+          <span class="sprite-role">Won&rsquo;t stop chasing</span>
         </li>
         <li class="sprite-card">
           <div class="sprite-well sprite-well-tall">
@@ -160,7 +158,7 @@
               height="32">
           </div>
           <span class="sprite-name">Bile Spitter</span>
-          <span class="sprite-role">Ranged acid</span>
+          <span class="sprite-role">Lobbed venom</span>
         </li>
         <li class="sprite-card">
           <div class="sprite-well sprite-well-tall">
@@ -168,7 +166,7 @@
               height="32">
           </div>
           <span class="sprite-name">Bone Dasher</span>
-          <span class="sprite-role">Telegraphed lunge</span>
+          <span class="sprite-role">Charges on sight</span>
         </li>
         <li class="sprite-card">
           <div class="sprite-well sprite-well-tall">
@@ -176,7 +174,7 @@
               height="48">
           </div>
           <span class="sprite-name">Crypt Brute</span>
-          <span class="sprite-role">Heavy tank</span>
+          <span class="sprite-role">Walking wall</span>
         </li>
         <li class="sprite-card">
           <div class="sprite-well sprite-well-tall">
@@ -184,13 +182,13 @@
               height="64">
           </div>
           <span class="sprite-name">Plague Warden</span>
-          <span class="sprite-role">Poison-pool boss</span>
+          <span class="sprite-role">Catacombs boss</span>
         </li>
       </ul>
 
       <p class="section-note">
-        Next up: larger open-world exterior zones, a fog-of-war minimap, Nightmare and Hell tiers, and an expanded
-        weapon pool.
+        Coming next: wider surface realms beyond the catacombs, Nightmare and Hell runs, and a much bigger pile of guns
+        to burn through.
       </p>
     </section>
 
@@ -199,7 +197,7 @@
       <dl class="facts">
         <div class="facts-row">
           <dt>Status</dt>
-          <dd>In development (playable MVP complete)</dd>
+          <dd>In development &middot; Early playable build</dd>
         </div>
         <div class="facts-row">
           <dt>Genre</dt>
@@ -211,7 +209,7 @@
         </div>
         <div class="facts-row">
           <dt>Controls</dt>
-          <dd>Keyboard &amp; mouse &middot; Radial touch on mobile</dd>
+          <dd>Keyboard &amp; mouse &middot; Touch</dd>
         </div>
         <div class="facts-row">
           <dt>Built with</dt>
@@ -233,7 +231,7 @@
     </section>
 
     <footer class="page-footer">
-      <p>Questions or press: <a class="text-link" href="mailto:bandolier@pushurata.com">bandolier@pushurata.com</a></p>
+      <p>Follow along or say hello: <a class="text-link" href="mailto:bandolier@pushurata.com">bandolier@pushurata.com</a></p>
       <p><a class="text-link" href="/">&larr; pushurata.com</a></p>
     </footer>
   </main>
