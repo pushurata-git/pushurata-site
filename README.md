@@ -1,6 +1,6 @@
 # pushurata.com
 
-Zero-dependency light editorial portfolio site designed for Cloudflare Pages.
+Minimal, zero-dependency static site designed for Cloudflare Pages.
 
 ## Local Preview
 
@@ -24,6 +24,5 @@ Every push to `main` deploys automatically to production, and branch pushes get 
 
 ## Customizing
 
-- **Copy, projects & links:** Edit `public/index.html` (all placeholder slots are clearly commented).
+- **Copy & contact link:** Edit `public/index.html` (and `public/404.html`).
 - **Colors & typography:** Edit CSS variables at the top of `public/styles.css`.
-- **Project screenshots:** Place `.webp` or `.png` images in `public/assets/` and replace the `.media-placeholder` div inside each `.project-media` block with `<img src="./assets/your-image.webp" alt="...">`.
