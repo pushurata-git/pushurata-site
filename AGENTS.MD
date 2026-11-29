@@ -18,6 +18,7 @@
 - **Explicit staging & pre-commit audit:** Never run blind `git add -A` or `git add .`. Stage explicit paths (`git add <paths>`) after reviewing `git status` and `git diff --staged` to catch secrets, temp/build junk, debug logs, or stale generated assets.
 - **Atomic Conventional Commits:** One logical change per commit. Format: `<type>(<scope>): <imperative summary>` (≤72 chars; `feat`, `fix`, `refactor`, `perf`, `docs`, `build`, `test`, `chore`). Add a brief body explaining *why* when non-trivial.
 - **No bypassing gates or interactive prompts:** Never pass `--no-verify` / `-n`. Use non-interactive flags (`-m`, no `-p`/`-i`) and prefer `git switch` / `git restore` over `git checkout`.
+- **Repository Git identity:** Commits in this repository must use repo-local identity `pushurata-git <git@pushurata.com>` (configured in `.git/config`, alongside repo-local `core.sshCommand` pointing to the dedicated `pushurata` SSH key with `IdentitiesOnly=yes`); verify `git config user.name` and `git config user.email` before committing.
 
 ## General Discipline
 
