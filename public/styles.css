@@ -142,10 +142,11 @@ body.project-page {
 }
 
 .site-back a {
+  display: inline-block;
   color: var(--ink-muted);
   text-decoration: none;
   border-bottom: 1px solid transparent;
-  padding-bottom: 2px;
+  padding: 4px 0 2px;
   transition: color 150ms ease, border-color 150ms ease;
 }
 
@@ -227,8 +228,8 @@ body.project-page {
 }
 
 .pixel-art {
-  image-rendering: pixelated;
   image-rendering: crisp-edges;
+  image-rendering: pixelated;
 }
 
 .media-caption {
@@ -245,7 +246,7 @@ body.project-page {
 
 .section p {
   margin: 0;
-  color: var(--ink-muted);
+  color: var(--ink);
 }
 
 .section p + p {
@@ -272,7 +273,7 @@ body.project-page {
 .highlights p {
   margin: 0;
   font-size: 0.9375rem;
-  color: var(--ink-muted);
+  color: var(--ink);
 }
 
 .subsection-label {
@@ -305,8 +306,8 @@ body.project-page {
 }
 
 .sprite-well {
-  height: 64px;
-  background: var(--sprite-well);
+  height: 76px;
+  background: radial-gradient(circle, #352F42 0%, var(--sprite-well) 78%);
   border: 1px solid var(--line);
   border-radius: 4px;
   display: grid;
@@ -314,7 +315,7 @@ body.project-page {
 }
 
 .sprite-well-tall {
-  height: 80px;
+  height: 112px;
 }
 
 .sprite-well img {
@@ -381,9 +382,20 @@ body.project-page {
   margin: 0;
 }
 
+.page-footer .text-link {
+  display: inline-block;
+  padding: 4px 0 2px;
+}
+
 @media (max-width: 540px) {
   .sprite-grid-5 {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .sprite-grid-5 .sprite-card {
+    flex: 0 1 calc((100% - 20px) / 3);
   }
 }
 
@@ -398,11 +410,9 @@ body.project-page {
   .sprite-grid-3 {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
-}
 
-@media (max-width: 360px) {
-  .sprite-grid-5 {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+  .sprite-grid-5 .sprite-card {
+    flex: 0 1 calc((100% - 10px) / 2);
   }
 }
 
