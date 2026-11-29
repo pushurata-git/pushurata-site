@@ -1,0 +1,12 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Cloudflare / Node local artifacts
+.wrangler/
+node_modules/
+
+# Environment & logs
+.env
+.env.*
+*.log
