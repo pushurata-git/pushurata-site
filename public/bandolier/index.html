@@ -7,7 +7,7 @@
   <title>Bandolier &mdash; Pushurata</title>
   <meta name="description"
     content="Scavenge loaded guns, shoot until they click empty, and toss them aside. A fast top-down pixel shooter across ash-swept ruins and catacombs with Diablo 2-style gear.">
-  <meta name="theme-color" content="#211D28">
+  <meta name="theme-color" content="#FAF9F6">
   <link rel="canonical" href="https://pushurata.com/bandolier/">
 
   <meta property="og:type" content="website">
@@ -37,7 +37,10 @@
       "operatingSystem": ["macOS", "Windows", "Linux", "Android", "iOS"],
       "url": "https://pushurata.com/bandolier/",
       "image": "https://pushurata.com/bandolier/assets/cover.png",
-      "screenshot": "https://pushurata.com/bandolier/assets/screenshots/ashfields.png",
+      "screenshot": [
+        "https://pushurata.com/bandolier/assets/scenes/ashfields.png",
+        "https://pushurata.com/bandolier/assets/scenes/cathedral.png"
+      ],
       "author": {
         "@type": "Organization",
         "name": "Pushurata",
@@ -93,17 +96,28 @@
     <section class="section" aria-labelledby="showcase-heading">
       <h2 class="section-label" id="showcase-heading">First look</h2>
       <p>
-        Early gameplay from Act I &mdash; spanning the Ashfields, Sunken Cathedral, and the Catacombs.
+        Early scenes from Act I &mdash; spanning the Ashfields, Sunken Cathedral, and the Catacombs.
       </p>
 
       <figure class="screenshot-frame">
         <div class="media-box">
-          <img src="./assets/screenshots/ashfields.png"
-            alt="In-game screenshot of Bandolier showing the player firing a shotgun at an Ash Zombie and Swarmer outside the Ashfields encampment gate"
-            width="1536" height="864" loading="lazy">
+          <img class="pixel-art" src="./assets/scenes/ashfields.png"
+            alt="Bandolier Ashfields scene outside the encampment gate with the player firing a double-barrel shotgun at zombies, swarmers, and a bone dasher"
+            width="1152" height="648" loading="lazy">
         </div>
         <figcaption class="media-caption">
           Fighting past the Ashfields encampment gate with a scavenged shotgun.
+        </figcaption>
+      </figure>
+
+      <figure class="screenshot-frame">
+        <div class="media-box">
+          <img class="pixel-art" src="./assets/scenes/cathedral.png"
+            alt="Bandolier Sunken Cathedral boss scene showing an arc gun lightning bolt hitting the Cathedral Inquisitor past active fire grates"
+            width="1152" height="648" loading="lazy">
+        </div>
+        <figcaption class="media-caption">
+          Chaining an arc gun bolt into the Cathedral Inquisitor past live fire grates.
         </figcaption>
       </figure>
 
@@ -146,6 +160,45 @@
         </li>
       </ul>
 
+      <h3 class="subsection-label">Relics</h3>
+      <ul class="sprite-grid sprite-grid-5">
+        <li class="sprite-card">
+          <div class="sprite-well">
+            <img class="pixel-art" src="./assets/relics/unique_wyrmfang.png" alt="" width="48" height="48" loading="lazy">
+          </div>
+          <span class="sprite-name">Wyrmfang Sigil</span>
+          <span class="sprite-role">Shots pierce foes</span>
+        </li>
+        <li class="sprite-card">
+          <div class="sprite-well">
+            <img class="pixel-art" src="./assets/relics/unique_mirror_shard.png" alt="" width="48" height="48" loading="lazy">
+          </div>
+          <span class="sprite-name">Mirror Shard</span>
+          <span class="sprite-role">Ricochet off walls</span>
+        </li>
+        <li class="sprite-card">
+          <div class="sprite-well">
+            <img class="pixel-art" src="./assets/relics/unique_void_capacitor.png" alt="" width="48" height="48" loading="lazy">
+          </div>
+          <span class="sprite-name">Void Capacitor</span>
+          <span class="sprite-role">Shockwave on empty</span>
+        </li>
+        <li class="sprite-card">
+          <div class="sprite-well">
+            <img class="pixel-art" src="./assets/relics/unique_chrono_loader.png" alt="" width="48" height="48" loading="lazy">
+          </div>
+          <span class="sprite-name">Chrono Loader</span>
+          <span class="sprite-role">Reloads holstered</span>
+        </li>
+        <li class="sprite-card">
+          <div class="sprite-well">
+            <img class="pixel-art" src="./assets/relics/unique_brimstone.png" alt="" width="48" height="48" loading="lazy">
+          </div>
+          <span class="sprite-name">Brimstone Core</span>
+          <span class="sprite-role">Kills detonate</span>
+        </li>
+      </ul>
+
       <h3 class="subsection-label">Bestiary</h3>
       <ul class="sprite-grid sprite-grid-4">
         <li class="sprite-card">
@@ -179,7 +232,7 @@
       </ul>
 
       <p class="section-note">
-        A small taste &mdash; 19 firearms, Nightmare and Hell runs, and more acts ahead.
+        A small taste &mdash; 19 firearms, rule-bending relics, Nightmare and Hell runs, and more acts ahead.
       </p>
     </section>
 
